@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "name": "Cox's Bazar",
+    "slug": "coxs-bazar",
+    "location": "Chattogram, Bangladesh",
+    "description": "Cox's Bazar is the longest uninterrupted natural sea beach in the world, stretching over 120 kilometers along the Bay of Bengal. It is one of the most popular tourist destinations in Bangladesh, attracting millions of visitors every year. The beach is famous for its golden sand, breathtaking sunsets, gentle sea waves, and peaceful atmosphere. Visitors can enjoy sea bathing, beach walking, photography, and fresh seafood. Popular nearby attractions include Inani Beach, Himchari National Park, and the scenic Marine Drive road. The town also offers a wide range of hotels, restaurants, and shopping options. Whether you want a relaxing holiday or an adventurous seaside experience, Cox's Bazar provides the perfect coastal getaway.",
+    "mainImage": "https://i.ibb.co.com/9HvJDpfr/Rectangle-1-2.png",
+    "rating": 4.8, 
+    "totalReviews": 2543,
+    "bestTimeToVisit": "October to March",
+    "popularSpots": [
+      "Inani Beach",
+      "Laboni Beach",
+      "Himchari National Park",
+      "Marine Drive"
+    ],
+    "activities": [
+      "Sea bathing",
+      "Beach walking",
+      "Photography",
+      "Boat riding"
+    ],
+    "latitude": 21.4272,
+    "longitude": 92.0058,
+    "isFeatured": true
+  },
+  {
+    "id": 2,
+    "name": "Sreemangal",
+    "slug": "sreemangal",
+    "location": "Moulvibazar, Bangladesh",
+    "description": "Sreemangal is widely known as the tea capital of Bangladesh due to its endless rolling tea gardens and lush green hills. Located in the Sylhet division, this peaceful town is a paradise for nature lovers and travelers seeking calm surroundings. The area is home to Lawachara National Park, where visitors can explore tropical forests and spot rare wildlife species. Sreemangal is also famous for its unique seven-layer tea, a must-try local specialty. Tourists can enjoy tea garden tours, bird watching, hiking trails, and visits to scenic lakes such as Madhabpur Lake. The cool weather, green landscapes, and quiet environment make Sreemangal an ideal destination for relaxation and eco-tourism.",
+    "mainImage": "https://i.ibb.co.com/0yz1Hkjr/Sreemongol.png" ,
+    "rating": 4.6,
+    "totalReviews": 1387,
+    "bestTimeToVisit": "November to February",
+    "popularSpots": [
+      "Lawachara National Park",
+      "Madhabpur Lake",
+      "Baikka Beel"
+    ],
+    "activities": [
+      "Tea garden tour",
+      "Wildlife watching",
+      "Nature photography",
+      "Hiking"
+    ],
+    "latitude": 24.3065,
+    "longitude": 91.7296,
+    "isFeatured": true
+  },
+  {
+    "id": 3,
+    "name": "Sajek Valley",
+    "slug": "sajek-valley",
+    "location": "Rangamati, Bangladesh",
+    "description": "Sajek Valley, often called the Queen of Hills, is one of the most breathtaking hill destinations in Bangladesh. Located in the Rangamati district, it is famous for its dramatic cloud formations, stunning sunrise views, and panoramic mountain scenery. During certain times of the year, the valley appears to float above clouds, creating a magical atmosphere. Visitors can explore Konglak Hill, the highest point in Sajek, and experience the culture of local indigenous communities. The journey to Sajek itself is an adventure, with winding roads passing through green hills and valleys. It is an ideal destination for couples, families, and photographers looking for natural beauty and peaceful surroundings.",
+    "mainImage": "https://i.ibb.co.com/cSP0zWJW/Sajek.png" ,
+    
+    "rating": 4.7,
+    "totalReviews": 1985,
+    "bestTimeToVisit": "September to March",
+    "popularSpots": [
+      "Konglak Hill",
+      "Ruilui Para",
+      "Sajek View Point"
+    ],
+    "activities": [
+      "Sunrise viewing",
+      "Cloud watching",
+      "Hill trekking",
+      "Photography"
+    ],
+    "latitude": 23.3816,
+    "longitude": 92.2938,
+    "isFeatured": true
+  },
+  {
+    "id": 4,
+    "name": "Sundarbans",
+    "slug": "sundarbans",
+    "location": "Khulna, Bangladesh",
+    "description": "The Sundarbans is the largest mangrove forest in the world and a UNESCO World Heritage Site. Spanning across southern Bangladesh, this unique ecosystem is famous for being the natural habitat of the Royal Bengal Tiger. The forest is crisscrossed by a network of rivers, canals, and tidal waterways, making boat safaris the primary way to explore the area. Visitors can observe diverse wildlife including deer, crocodiles, monkeys, and numerous bird species. Popular tourist points include Karamjal Wildlife Center, Hiron Point, and Kotka Beach. The Sundarbans offers a rare opportunity to experience untouched natural beauty and adventure tourism in a protected environment.",
+    "mainImage": "https://i.ibb.co.com/7cTYVnH/sundorbon.png" ,
+    "rating": 4.9,
+    "totalReviews": 1124,
+    "bestTimeToVisit": "November to February",
+    "popularSpots": [
+      "Karamjal",
+      "Hiron Point",
+      "Kotka Beach"
+    ],
+    "activities": [
+      "Boat safari",
+      "Wildlife exploration",
+      "Photography",
+      "Nature tour"
+    ],
+    "latitude": 21.9497,
+    "longitude": 89.1833,
+    "isFeatured": true
+  }
+]

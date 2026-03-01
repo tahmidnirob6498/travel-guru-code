@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@plugin "daisyui";
+@plugin "daisyui/theme" {
+  name: "light";
+  default: true;
+  --color-primary: #F9A51A;
+  
+}
+
+.home-css{
+  background-image: url('https://i.postimg.cc/tCHNWnjg/Rectangle-1.png');
+  background-repeat: no-repeat;
+  background-size: auto;
+@apply min-h-screen bg-center relative bg-black opacity-100 bg-cover   
+}
+.active .img-item{
+  @apply border  border-black rounded-2xl p-1
+}
+
